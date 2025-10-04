@@ -22,11 +22,11 @@ resource "aws_internet_gateway" "tf-igw" {
 
 
 resource "aws_route_table" "tf-rt" {
-  vpc_id = aws_vpc.example.id
+  vpc_id = aws_vpc.tf-vpc.id
 
   route {
     cidr_block = "0.0.0.0/0"
-    gateway_id = aws_internet_gateway.example.id
+    gateway_id = aws_internet_gateway.tf-igw.id
   }
 
   tags = {
