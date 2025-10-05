@@ -7,6 +7,8 @@ terraform.tfstate.backup
 # Terraform state files and backups ( have switched to remote backend -- no need now)
 *.tfstate
 *.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
 
 # Keys and sensitive files
 *.key
