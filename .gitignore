@@ -1,0 +1,19 @@
+tf-key
+tf-key.pub
+terraform.tfstate
+terraform.tfstate.backup
+
+
+# Terraform state files and backups ( have switched to remote backend -- no need now)
+*.tfstate
+*.tfstate.*
+
+# Keys and sensitive files
+*.key
+*.pub
+tf-key
+tf-key.pub
+
+# crash logs
+crash.log
+crash.*.log
