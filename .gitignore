@@ -1,3 +1,6 @@
+
+.terraform/
+
 tf-key
 tf-key.pub
 terraform.tfstate
