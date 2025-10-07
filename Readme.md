@@ -1,4 +1,7 @@
 
-### Remember in TF structure: Block - Paramater - { arguments = "value"/{ ... } }
 
-### say in resource <service-type> <service-name> === here the service name is a refernce name provided by use can even specify in the block what name should be given to the resource
+# | Approach                                 | Use Case             | Pros                            | Cons                                                         |
+# | ---------------------------------------- | -------------------- | ------------------------------- | ------------------------------------------------------------ |
+# | **Your current monolithic multi-module** | Small projects, PoCs | Easy to see everything          | Hard to scale, risky, all envs share state                   |
+# | **Terraform Workspaces**                 | Moderate projects    | Single codebase, easy switching | Shared backend, conditional logic needed for env differences |
+# | **Separate directories + states**        | Production-grade     | Full isolation, safe            | Slight duplication, more directories                         |
